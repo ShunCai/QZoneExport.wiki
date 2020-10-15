@@ -1,4 +1,4 @@
-Welcome to the QZoneExport wiki!
+QQ空间导出助手使用说：
 
 * [简介](简介)
 * [功能](功能)
