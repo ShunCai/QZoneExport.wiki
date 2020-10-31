@@ -1,0 +1,8 @@
+- 全量、增量导出说说到HTML、Markdown、JSON文件 
+- 全量、增量导出日志到HTML、Markdown、JSON文件  
+- 全量、增量导出私密日记到HTML、Markdown、JSON文件  
+- 全量、增量导出相册、相片到HTML、Markdown、JSON文件  
+- 全量、增量导出视频到HTML、Markdown、JSON文件    
+- 全量、增量导出留言板到HTML、Markdown、JSON文件  
+- 全量、增量导出收藏夹到HTML、Markdown、JSON文件  
+- 全量、增量导出QQ好友到HTML、Markdown、Excel、JSON文件  
