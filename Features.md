@@ -6,3 +6,4 @@
 - 全量、增量导出留言板到HTML、Markdown、JSON文件  
 - 全量、增量导出收藏夹到HTML、Markdown、JSON文件  
 - 全量、增量导出QQ好友到HTML、Markdown、Excel、JSON文件  
+- 全量、增量导出最近访客到HTML、Markdown、Excel、JSON文件  
