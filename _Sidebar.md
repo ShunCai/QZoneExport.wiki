@@ -1,4 +1,4 @@
-[首页](Home)   
+[导航](Home)   
 [简介](Summary)   
 [功能](Features)   
 [安装](Install)   
