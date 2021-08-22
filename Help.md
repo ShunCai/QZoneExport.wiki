@@ -53,7 +53,7 @@
 1. 备份完成后，请先进行[进行QQ空间备份合并](#QQ空间备份合并)
 2. 合并完成后根据备份类型的不同，查看相应的文件
     - 备份方式为HTML时，可点击【QQ空间备份】文件夹下的index.html文件，用浏览器方式打开
-    - 备份方式为MarkDown时，根据需要查看相应的.md的文件，[如何打开.md文件点击这里](https://github.com/ShunCai/QZoneExport/wiki/Question#q20md后缀的文件如何查看)
+    - 备份方式为MarkDown时，根据需要查看相应的.md的文件，[如何打开.md文件点击这里](https://github.com/ShunCai/QZoneExport/wiki/Question#md后缀的文件如何查看)
     [![hS4bZj.md.png](https://z3.ax1x.com/2021/08/22/hS4bZj.md.png)](https://imgtu.com/i/hS4bZj)
 3. 更多问题[点击这里](https://github.com/ShunCai/QZoneExport/wiki/Question)
 
