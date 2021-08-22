@@ -1,80 +1,135 @@
-### 使用说明
-1. 先进行安装，可[在线安装](https://github.com/ShunCai/QZoneExport/wiki/Install#在线安装)或[离线安装](https://github.com/ShunCai/QZoneExport/wiki/Install#离线安装)
-2. 安装完成后，根据个人情况先进行助手的配置，详情请访问：[配置说明](https://github.com/ShunCai/QZoneExport/wiki/Configuration)
-3. [登录需要备份的QQ空间](https://i.qq.com/)  
-4. 插件栏点击插件图标  
-[![hSDvRA.png](https://z3.ax1x.com/2021/08/22/hSDvRA.png)](https://imgtu.com/i/hSDvRA)
-5. 根据个人情况，勾选需要备份的QQ空间数据，默认为全部备份  
-[![hSg5xH.png](https://z3.ax1x.com/2021/08/22/hSg5xH.png)](https://imgtu.com/i/hSg5xH)
-6. 点击开始备份，助手开始收集QQ空间数据，等待数据收集完成  
-[![hScJAK.md.png](https://z3.ax1x.com/2021/08/22/hScJAK.md.png)](https://imgtu.com/i/hScJAK)
-7. 收集完成后，点击【打包下载】按钮，下载QQ空间备份的ZIP包，等待下载完成
-[![hS2FoV.md.png](https://z3.ax1x.com/2021/08/22/hS2FoV.md.png)](https://imgtu.com/i/hS2FoV)
-[![hS2uLR.md.png](https://z3.ax1x.com/2021/08/22/hS2uLR.md.png)](https://imgtu.com/i/hS2uLR)
-8. 如果未关闭了【下载前询问每个文件的保存位置】，将提示下载位置，关闭了则直接保存到浏览器设置的下载文件夹中
-[![hSgiCD.md.png](https://z3.ax1x.com/2021/08/22/hSgiCD.md.png)](https://imgtu.com/i/hSgiCD)
-9. 点击【查看备份】按钮，将打开ZIP包所在的目录  
-[![hS2YSe.md.png](https://z3.ax1x.com/2021/08/22/hS2YSe.md.png)](https://imgtu.com/i/hS2YSe)  
-[![hS22Os.md.png](https://z3.ax1x.com/2021/08/22/hS22Os.md.png)](https://imgtu.com/i/hS22Os)
-10. [进行QQ空间备份文件夹的合并](https://github.com/ShunCai/QZoneExport/wiki/Help#QQ空间备份合并)
-11. [查看QQ空间备份内容](https://github.com/ShunCai/QZoneExport/wiki/Help#查看QQ空间备份)
+### 常见问题    
 
-#### QQ空间备份合并
-1. 下载的ZIP包，里面的是QQ空间的文案内容，不含具体的文件，如说说配图、相册相片等
-    - 比如，文件的名称为【QQ空间备份_QQ号.zip】  
-    [![hSRK1g.md.png](https://z3.ax1x.com/2021/08/22/hSRK1g.md.png)](https://imgtu.com/i/hSRK1g)
-    - 保存在下载目录中，如D:\下载\Chrome下载  
-    [![hS22Os.md.png](https://z3.ax1x.com/2021/08/22/hS22Os.md.png)](https://imgtu.com/i/hS22Os)
-    - 选择解压该文件到当前位置，将会得到一个命名为【QQ空间备份】的文件夹
-    [![hSRU9U.md.png](https://z3.ax1x.com/2021/08/22/hSRU9U.md.png)](https://imgtu.com/i/hSRU9U)
-    - 此时，备份的文案内容的所在路径为：D:\下载\Chrome下载\QQ空间备份
-2. 具体的文案配图、相册相片等，保存在相应的下载工具的下载文件夹中
-    - 文件下载工具为【浏览器】时，比如：D:\下载\Chrome下载\QQ空间备份
-    - 文件下载工具为【迅雷】时，比如：D:\下载\迅雷下载\QQ空间备份
-    - 文件下载工具为【Aria2】时，比如：D:\下载\Aria2\QQ空间备份
-3. QQ空间的文案内容保存位置，比如： D:\下载\Chrome下载\QQ空间备份，简称【文件夹A】
-[![hSRU9U.md.png](https://z3.ax1x.com/2021/08/22/hSRU9U.md.png)](https://imgtu.com/i/hSRU9U)
-4. QQ空间的文案的文件内容保存位置，比如： D:\下载\Aria2\QQ空间备份，简称【文件夹B】
-[![hSWF8U.md.png](https://z3.ax1x.com/2021/08/22/hSWF8U.md.png)](https://imgtu.com/i/hSWF8U)
-5. 合并两个【QQ空间备份】的文件夹，形成最终的【QQ空间备份】的文件夹，简称【文件夹C】
-    - 选择文案文件夹(D:\下载\Chrome下载\QQ空间备份)，右键复制
-    - 回到桌面，右键选择粘贴，桌面得到一个【QQ空间备份】的文件夹，简称【文件夹C】
-    - 选择文案的配图文件夹(D:\下载\Aria2\QQ空间备份)，右键复制
-    - 回到桌面，右键选择粘贴，提示覆盖，形成最终的完整备份，也就是【文件夹C】
-    [![hShBuQ.md.png](https://z3.ax1x.com/2021/08/22/hShBuQ.md.png)](https://imgtu.com/i/hShBuQ)
-6. 合并完成后，文件夹A与文件夹B，可以删除，文件夹C是完整备份，不能删除
-[![hS4nVs.md.png](https://z3.ax1x.com/2021/08/22/hS4nVs.md.png)](https://imgtu.com/i/hS4nVs)
-7. 合并完成后，可自行处理备份内容，如备份到U盘，或备份到百度网盘、阿里云盘等
-8. 以上文件名称与文件夹路径，仅作为说明使用，并不代表你的电脑相应路径下有相应的文件夹
+#### 是否会导致QQ空间账号被冻结
+1. 一般情况下不会，但如若
+2. 助手采集速度过快时，偶尔会造成QQ空间短暂的冻结，如造成相册访问空白等。
+3. 过段时间会自动解冻，如若介意，请勿使用，否则，后果自负。
+4. 可通过调整相应模块的数据采集时间
 
 ---
-
-#### 查看QQ空间备份
-1. 备份完成后，请先进行[进行QQ空间备份合并](#QQ空间备份合并)
-2. 合并完成后根据备份类型的不同，查看相应的文件
-    - 备份方式为HTML时，可点击【QQ空间备份】文件夹下的index.html文件，用浏览器方式打开
-    - 备份方式为MarkDown时，根据需要查看相应的.md的文件，[如何打开.md文件点击这里](https://github.com/ShunCai/QZoneExport/wiki/Question#q20md后缀的文件如何查看)
-    [![hS4bZj.md.png](https://z3.ax1x.com/2021/08/22/hS4bZj.md.png)](https://imgtu.com/i/hS4bZj)
-3. 更多问题[点击这里](https://github.com/ShunCai/QZoneExport/wiki/Question)
+#### 是否会导致QQ空间账号被封号
+1. 理论上不会，但不承诺一定不会封号
+2. 至少目前为止，本人没有遭遇封号
+3. 曾有用户反馈遭遇封号，如若介意，请勿使用，否则，后果自负。
 
 ---
+#### 是否会导致个人隐私的泄露
+1. 助手承诺不泄露个人隐私，第三方修改版除外
+2. 如因个人原因导致备份文件丢失与泄露，本助手概不负责。
+3. 更多详情请访问[隐私政策](https://github.com/ShunCai/QZoneExport/wiki/Privacy-Policy)
 
-#### 增量备份QQ空间
-1. 增量备份选择【全量】，先进行一次全量备份，参考[使用说明](#使用说明)与[QQ空间备份合并](#QQ空间备份合并)
-2. 第一次全量备份完成后，将会得到三个文件夹：
-    -  ZIP包解压出来的【QQ空间备份】，简称【文件夹A】，里面只有文案内容
-    -  下载工具中的【QQ空间备份】，简称【文件夹B】，里面只有文案的配图，如说说配图
-    -  合并完成之后的【QQ空间备份】，简称【文件夹C】，里面有完整的备份，含文案及配图
-3. 增量备份选择【上次备份】，参考第一次的备份步骤进行备份
-4. 第二次备份完成后，将会得到两个文件夹：
-    -  ZIP包解压出来的【QQ空间备份】，简称【文件夹D】，里面只有文案内容
-    -  下载工具中的【QQ空间备份】，简称【文件夹E】，里面只有文案的配图，如说说配图
-4. 先将【文件夹D】与【文件夹C】进行合并一次，也就是文件夹D覆盖到【文件夹C】
-5. 再将【文件夹E】与【文件夹C】进行合并一次，也就是文件夹E覆盖到【文件夹C】
-6. 最终得到的【文件夹C】，也就是完整的【QQ空间备份】，里面含有第一次备份的内容与第二次备份的内容
-7. 注意事项：
-    - 增量备份时，请勿调整备份类型，也就是说原来如果是HTML备份，增量备份时，别切换成MarkDown备份
-    - 增量备份的维度为发表时间，如说说发表时间
-    - 删除说说，增量备份时，不会同步删除说说，备份内容仍含有被删除的说说，说说评论同理
-    - 新增的评论，增量备份时，不会同步新增，备份内容不包含新增的评论
-    - 比如，第一次全量备份到第二次增量备份之间，新增的说说会备份，已备份的说说新增评论、新增浏览记录、新增点赞，甚至被删除，都不会同步备份。
+---
+#### 是否可以导出他人空间的数据
+1. 可以，但仅支持导出有权限访问或公开的数据
+2. 建议先征求他人同意后备份，避免造成误会或造成他人信息泄露
+3. 如果造成他人信息泄露，本助手概不负责
+4. 更多详情请访问[隐私政策](https://github.com/ShunCai/QZoneExport/wiki/Privacy-Policy)
+
+---
+#### 是否可以导出他人空间加密相册
+1. 不可以，如有大神可以破解，请联系本人！^_^
+2. 更多详情参考[是否可以导出他人空间的数据](https://github.com/ShunCai/QZoneExport/wiki/Question#是否可以导出他人空间的数据)
+
+---
+#### 无法进入QQ空间能否备份QQ空间内容
+1. 不可以，助手是用户访问QQ空间方式进行备份，无法进入时无法备份
+2. 比如QQ被封号、没有权限访问他人空间等等
+2. 更多详情参考[是否可以导出他人空间加密相册](https://github.com/ShunCai/QZoneExport/wiki/Question#是否可以导出他人空间加密相册)
+---
+
+#### 是否可以备份私密日记
+1. 可以，但需要先关闭私密日记的【独立密码认证】，可在备份完成后重启打开
+2. 关闭独立密码认证后，刷新重新备份
+
+---
+#### 文件下载工具为【浏览器】下载时，不停弹窗提示保存文件
+1. 请确保已关闭浏览器设置中的【下载前询问每个文件的保存位置】
+2. 更多详情，请[查看配置说明-文件下载工具](https://github.com/ShunCai/QZoneExport/wiki/Configuration#文件下载工具)
+
+---
+#### 文件下载工具为【浏览器】下载时，部分文件夹下载为TXT类型的文件，显示已被禁止
+1. QQ空间官方限制，浏览器下载无法绕过
+2. 建议使用【迅雷】下载或【Aria2】下载工具
+3. 更多详情，请[查看配置说明-文件下载工具](https://github.com/ShunCai/QZoneExport/wiki/Configuration#文件下载工具)
+4. 更多Aria2详情，请访问[Aria2](https://baidu.lvshuncai.com/?q=QXJpYTLkuIvovb3lt6Xlhbc=)
+
+---
+#### 文件下载工具为【迅雷】下载时，无法正常唤起或无法正常下载
+1. 确保已安装官方正版迅雷，版本10+以上
+2. 不保证第三方美化、破解、绿色版本可用
+3. 并确保管家类软件没有禁用迅雷的基础服务
+4. 更多详情，请[查看配置说明-文件下载工具](https://github.com/ShunCai/QZoneExport/wiki/Configuration#文件下载工具)
+
+---
+#### 文件下载工具为【Aria2】下载时，无法正常下载
+1. 确保Aria2已安装，版本1.35.0+
+2. 确保Aria2已启动，并开启HTTP方式的RPC服务，HTTPS未测试过。
+3. 更多详情，请[查看配置说明-文件下载工具](https://github.com/ShunCai/QZoneExport/wiki/Configuration#文件下载工具)
+4. 更多Aria2详情，请访问[Aria2](https://baidu.lvshuncai.com/?q=QXJpYTLkuIvovb3lt6Xlhbc=)
+
+---
+#### 助手是否可以支持其他下载工具
+1. 暂不支持其他下载工具，因为其他下载工具添加任务时，不支持指定目录的方式添加
+2. 如果有其他支持指定保存文件夹方式（含目录结构）添加任务的下载工具，可联系我
+
+---
+#### 备份的ZIP包无法使用系统默认解压工具打开与解压
+1. 兼容性问题，暂不处理
+2. 可使用使用第三方解压工具，如7-Zip、Bandizip、360压缩等
+
+---
+#### 助手备份成功后，备份文件在哪，如何进行查看
+更多详情请访问：[使用说明](https://github.com/ShunCai/QZoneExport/wiki/Help)
+
+---
+#### 备份的内容是否支持离线，就是无网络查看
+1. 备份类型为HTML方式时不支持，因为有很多第三方插件是采用在线访问的方式
+2. 备份类型为其它方式时，部分支持，但可能有部分内容无法正常查看，如表情。
+
+---
+#### 查看QQ空间备份数据时，发现数据缺少
+1. 先确认QQ空间是否能正常查看相应的数据
+2. 如果QQ空间可正常查看，有可能就是助手采集数据频率过快导致的
+3. 建议上调相应模块的【查询间隔】后刷新QQ空间页面重新备份
+3. 更多详情请访问：[配置说明-查询间隔](https://github.com/ShunCai/QZoneExport/wiki/Configuration#查询间隔)
+
+---
+#### 查看HTML或MD文件时，图片无法正常显示
+1. 请确保备份文件夹已进行合并
+2. 请确认第三方文件下载工具的下载任务已全部完成
+3. 更多详情请访问：[使用说明](https://github.com/ShunCai/QZoneExport/wiki/Help)
+
+---
+#### 相冊下載的相片是否为原图
+1. 相册下载时，可指定清晰度，默认为原图
+2. 如若不是原图，请确认QQ空间是否存在原图
+
+---
+#### 相冊下载的相片创建时间为什么不是原图的创建时间
+1. 下载时，无法指定相片的创建时间，默认相片的创建时间为下载文件的时间
+2. 但会保留原图的Exif信息，如相片的拍摄时间，坐标地点等，当然，前提是上传相片到QQ空间时，勾选了原图
+
+---
+#### 说说下载的相片是否为原图
+1. 说说配图不存在原图
+
+---
+#### 文件下载工具为【迅雷（下载链接）】时，得到的下载链接是否存在有效期
+1. 视频链接存在有效期
+2. 建议尽快下载
+3. 使用方法，打开相应的链接文件，复制，然后打开迅雷
+4. 如不自动新建任务，可人工拷贝链接新增下载任务
+
+---
+#### 如何增量备份QQ空间数据
+[详情点击这里](https://github.com/ShunCai/QZoneExport/wiki/Help#增量备份QQ空间)
+
+---
+#### MD后缀的文件如何查看
+1. 使用 [Typora](https://www.typora.io/)或 [Atom](https://atom.io/) 等Markdown编辑器查看相应的.md文件
+2. 更多[Markdown编辑器](https://baidu.lvshuncai.com/?q=TWFya2Rvd27nvJbovpHlmag=)
+
+---
+#### 是否支持一键删除QQ空间内容
+1. 不支持，也没有支持的打算，本助手只是备份数据
+2. 已有第三方软件、扩展、脚本支持，可自行百度
