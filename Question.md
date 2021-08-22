@@ -127,7 +127,7 @@
 ---
 #### MD后缀的文件如何查看
 1. 使用 [Typora](https://www.typora.io/)或 [Atom](https://atom.io/) 等Markdown编辑器查看相应的.md文件
-2. 更多[Markdown编辑器](https://baidu.lvshuncai.com/?q=TWFya2Rvd27nvJbovpHlmag=)
+2. 更多详情请访问：[Markdown编辑器](https://baidu.lvshuncai.com/?q=TWFya2Rvd27nvJbovpHlmag=)
 
 ---
 #### 是否支持一键删除QQ空间内容
