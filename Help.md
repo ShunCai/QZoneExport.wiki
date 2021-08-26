@@ -20,13 +20,14 @@
 11. [查看QQ空间备份内容](https://github.com/ShunCai/QZoneExport/wiki/Help#查看QQ空间备份)
 
 #### QQ空间备份合并
-1. 下载的ZIP包，里面的是QQ空间的文案内容，不含具体的文件，如说说配图、相册相片等
+1. 下载的ZIP包，里面的是QQ空间的文案内容，不含具体的文件，如说说配图、相册相片等，也就是说，如果这个时候直接进行查看，就只会看到文案内容，看不到文案配图。
     - 比如，文件的名称为【QQ空间备份_QQ号.zip】  
     [![hSRK1g.md.png](https://z3.ax1x.com/2021/08/22/hSRK1g.md.png)](https://imgtu.com/i/hSRK1g)
     - 保存在下载目录中，如D:\下载\Chrome下载  
     [![hS22Os.md.png](https://z3.ax1x.com/2021/08/22/hS22Os.md.png)](https://imgtu.com/i/hS22Os)
     - 选择解压该文件到当前位置，将会得到一个命名为【QQ空间备份】的文件夹
-    [![hSRU9U.md.png](https://z3.ax1x.com/2021/08/22/hSRU9U.md.png)](https://imgtu.com/i/hSRU9U)
+    [![hSRU9U.md.png](https://z3.ax1x.com/2021/08/22/hSRU9U.md.png)](https://imgtu.com/i/hSRU9U)  
+    [![huOItU.png](https://z3.ax1x.com/2021/08/26/huOItU.png)](https://imgtu.com/i/huOItU)
     - 此时，备份的文案内容的所在路径为：D:\下载\Chrome下载\QQ空间备份
 2. 具体的文案配图、相册相片等，保存在相应的下载工具的下载文件夹中
     - 文件下载工具为【浏览器】时，比如：D:\下载\Chrome下载\QQ空间备份
