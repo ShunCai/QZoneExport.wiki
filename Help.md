@@ -27,7 +27,7 @@
     [![hS22Os.md.png](https://z3.ax1x.com/2021/08/22/hS22Os.md.png)](https://imgtu.com/i/hS22Os)
     - 选择解压该文件到当前位置，将会得到一个命名为【QQ空间备份】的文件夹
     [![hSRU9U.md.png](https://z3.ax1x.com/2021/08/22/hSRU9U.md.png)](https://imgtu.com/i/hSRU9U)  
-    [![huOItU.png](https://z3.ax1x.com/2021/08/26/huOItU.png)](https://imgtu.com/i/huOItU)
+    [![huXeN8.png](https://z3.ax1x.com/2021/08/26/huXeN8.png)](https://imgtu.com/i/huXeN8)   
     - 此时，备份的文案内容的所在路径为：D:\下载\Chrome下载\QQ空间备份
 2. 具体的文案配图、相册相片等，保存在相应的下载工具的下载文件夹中
     - 文件下载工具为【浏览器】时，比如：D:\下载\Chrome下载\QQ空间备份
