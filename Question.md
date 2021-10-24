@@ -46,8 +46,8 @@
 2. 更多详情，请[查看配置说明-文件下载工具](https://github.com/ShunCai/QZoneExport/wiki/Configuration#文件下载工具)
 
 ---
-#### 文件下载工具为【浏览器】下载时，部分文件夹下载为TXT类型的文件，显示已被禁止
-1. QQ空间官方限制，浏览器下载无法绕过
+#### 文件下载工具为【浏览器】下载时，部分下载文件后缀名为TXT/HTML，且显示为已禁止。
+1. QQ空间官方限制跨域限制，一般部分视频下载时出现，浏览器下载无法绕过
 2. 建议使用【迅雷】下载或【Aria2】下载工具
 3. 更多详情，请[查看配置说明-文件下载工具](https://github.com/ShunCai/QZoneExport/wiki/Configuration#文件下载工具)
 4. 更多Aria2详情，请访问[Aria2](https://baidu.lvshuncai.com/?q=QXJpYTLkuIvovb3lt6Xlhbc=)
